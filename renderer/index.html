@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keys Help - Documentation Browser</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/default.min.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <h1>Keys Help</h1>
+            <div class="header-controls">
+                <button id="searchBtn" class="btn">Search</button>
+                <button id="themeToggle" class="btn">🌙</button>
+            </div>
+        </header>
+        
+        <div class="main-container">
+            <nav class="sidebar">
+                <div class="sidebar-header">
+                    <h3>Documentation</h3>
+                </div>
+                <div class="file-list" id="fileList">
+                    <div class="loading">Loading files...</div>
+                </div>
+            </nav>
+            
+            <main class="content-area">
+                <div class="tab-container">
+                    <div class="tab-list" id="tabList">
+                        <div class="tab active" data-file="welcome">
+                            <span class="tab-title">Welcome</span>
+                            <button class="tab-close">×</button>
+                        </div>
+                    </div>
+                    <button class="tab-new" id="tabNew">+</button>
+                </div>
+                
+                <div class="content-container">
+                    <div class="content" id="content">
+                        <div class="welcome-message">
+                            <h1>Welcome to Keys Help</h1>
+                            <p>Select a documentation file from the sidebar to get started.</p>
+                            <p>Use the tabs above to open multiple documents simultaneously.</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+        
+        <div class="search-overlay" id="searchOverlay">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search documentation...">
+                <div class="search-results" id="searchResults"></div>
+                <button class="search-close" id="searchClose">×</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.3/purify.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
